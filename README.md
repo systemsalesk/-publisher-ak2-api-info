@@ -1,4 +1,4 @@
-PublisherAK2
+# PublisherAK2
 
 Prywatna aplikacja dla jednego sprzedawcy · Windows · wersja 3.0.0
 
@@ -28,4 +28,4 @@ Dostęp do aplikacji ma operator lokalnego konta Windows. Program zabezpiecza da
 
 ## Kontakt techniczny
 
-[Adres e-mail do zatwierdzenia przed publikacją]
+systemsalesk@gmail.com
